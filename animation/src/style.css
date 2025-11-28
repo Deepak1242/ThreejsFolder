@@ -1,0 +1,14 @@
+*{
+
+  padding: 0;
+  margin: 0;
+  background-color: gray;
+  overflow-x: hidden;
+}
+
+#videoCanvas{
+
+  height: 55vw;
+  width: 100vw;
+  
+}
